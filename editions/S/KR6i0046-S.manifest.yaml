@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0046/S/v1
+canonical_location: https://kanripo.org/bkk/KR6i0046/S/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上生經疏隨新抄科文
+  identifiers:
+    krp: KR6i0046
+    cbeta: S06n0047
+    cbeta_old_id: S06n0047
+    authorityid: CA0008317
+    json_key: S0047
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/S/S06/S06n0047.xml
+    old_id: S06n0047
+  edition:
+    short: S
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0046_000-S.yaml, hash: 'sha256:3749114f60ef53836ea684d9d51b02292b994df90387ef7815aab0f20591ccda'}
+  - {seq: 1, filename: KR6i0046_001-S.yaml, hash: 'sha256:4e6f0e685f765265f297ad8c64db5092dba441941e6bdf508202f4d3fb1d4a2f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0046_000-S.markers.yaml, hash: 'sha256:41b998ba74bf4d29ece789be4ea7bebfa329a7887bd602414bf8def81752aa2f'}
+  - {seq: 1, role: markers, filename: assets/KR6i0046_001-S.markers.yaml, hash: 'sha256:d5c7d928be9b941f254e294bd19a2633f4fd15db0a61bb48041c554ebb006476'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0046_S_001-juan-start
+    span:
+    - body
+    - 0
+    - 7317
+  label: ''
+  type: juan
+  level: 1
+hash: sha256:d7624595e22598595b6adf7e292023515a8855b235b8090b086951c4c0940fa4
